@@ -1,0 +1,12 @@
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/location_alert_splash_screen.svg
+  color_dark: "#121212"
+  image_dark: assets/images/location_alert_splash_screen.svg
+
+
+  android_12:
+    image: assets/images/location_alert_logo.svg
+    icon_background_color: "#ffffff"
+    image_dark: assets/images/location_alert_logo.svg
+    icon_background_color_dark: "#121212"
